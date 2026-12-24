@@ -1,0 +1,1 @@
+const ADS="own";window.VERSION="1.1.1 · web · 24/12 22:36";
